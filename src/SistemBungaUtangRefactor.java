@@ -170,7 +170,7 @@ public class SistemBungaUtangRefactor {
 
     /**
      * Menampilkan hasil perhitungan bunga dan total pembayaran peminjam.
-     *
+     *tesssssssssssssssssssssss
      * @param p objek {@code Peminjam} yang datanya akan ditampilkan
      */
     private static void tampilkanHasil(Peminjam p) {
